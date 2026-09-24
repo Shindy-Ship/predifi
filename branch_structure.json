@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "chore/remove-stale-pr-draft-files",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "chore/remove-stale-pr-draft-files": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "chore/remove-stale-pr-draft-files",
+    "origin"
+  ]
+}
